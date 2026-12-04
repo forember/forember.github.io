@@ -50,9 +50,9 @@ image:  /assets/images/NeedAccessLayout.png
 
 ## Skills Developed
 
-- Network Analysis: I determined the combined service area for the clinics using network analysis tools in ArcGIS Pro.
-- Feature Selection: Not all features in the OpenStreetMap data were relevant to the ability to walk to CATS stops.
-- GTFS Format: Stop and timing data for CATS was provided by Mecklenburg County in GTFS format.
+- **Network Analysis:** I determined the combined service area for the clinics using network analysis tools in ArcGIS Pro.
+- **Feature Selection:** Not all features in the OpenStreetMap data were relevant to the ability to walk to CATS stops.
+- **GTFS Format:** Stop and timing data for CATS was provided by Mecklenburg County in GTFS format.
 
 - - -
 
