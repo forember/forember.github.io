@@ -1,8 +1,9 @@
 ---
 layout: post
 title:  "Public Transit Access to Spanish-Language HIV Services"
-date:   2026-10-30 12:18 -0400
+date:   2026-12-03 19:12 -0400
 categories: portfolio
+image:  /assets/images/NeedAccessLayout.png
 ---
 
 <style>

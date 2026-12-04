@@ -1,8 +1,9 @@
 ---
 layout: post
-title:  "Mountain Lion Corridors between Santa Monica and San Gabriel"
-date:   2026-12-03 19:10 -0400
+title:  "Mountain Lion Corridors: Santa Monica and San Gabriel"
+date:   2026-12-03 19:11 -0400
 categories: portfolio
+image:  /assets/images/Analysis_Results_Layout.png
 ---
 
 <style>

@@ -4,15 +4,6 @@ title: About
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+![Photo of Emberlynn McKinney](/assets/images/20260828-2.png){: style="position: relative; left: 25%; width: 50%; border: solid #e8e8e8 1px; padding: 4px; border-radius: 16px;"}
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
-
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
-
-
-[jekyll-organization]: https://github.com/jekyll
+I am Emberlynn McKinney, a Computer Science and Environmental Sciences student at Winthrop University in Rock Hill, SC. This site shows off some of the projects I did in ArcGIS Pro for my geography classes at Winthrop.

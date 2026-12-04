@@ -3,6 +3,7 @@ layout: post
 title:  "Farming Resilience in the Colca Valley"
 date:   2026-12-03 19:10 -0400
 categories: portfolio
+image:  /assets/images/FarmingResilience_McKinney.png
 ---
 
 <style>
