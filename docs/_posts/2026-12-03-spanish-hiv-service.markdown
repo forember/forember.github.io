@@ -50,9 +50,9 @@ image:  /assets/images/NeedAccessLayout.png
 
 ## Skills Developed
 
-- **Network Analysis:** I determined the combined service area for the clinics using network analysis tools in ArcGIS Pro.
-- **Feature Selection:** Not all features in the OpenStreetMap data were relevant to the ability to walk to CATS stops.
-- **GTFS Format:** Stop and timing data for CATS was provided by Mecklenburg County in GTFS format.
+- **Network Analysis:** I determined the combined service area for the clinics using the network analysis tools in ArcGIS Pro, and weighed the explanatory value of different parameters for the network analysis, such as total time of travel for the service area.
+- **Feature Selection:** I selected which roads and paths to include in the network analysis for walking using informed judgement on general walkability of different OpenStreetMap classes and tags, which I imported into ArcGIS Pro by selecting the features intersecting Mecklenburg County in QGIS and exporting them as a GeoPackage.
+- **GTFS Format:** I learned to import data from the GTFS transit timing format into features usable by ArcGIS Pro's network analysis tools, since stop and timing data for CATS was provided by Mecklenburg County in GTFS format.
 
 - - -
 

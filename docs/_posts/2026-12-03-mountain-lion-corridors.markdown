@@ -41,9 +41,9 @@ image:  /assets/images/Analysis_Results_Layout.png
 
 ## Skills Developed
 
-- **Suitability Modeling:** We had to determine what factors and weights to apply for creating a suitability surface for traversal of terrain by mountain lions.
-- **Corridor Cost Surfaces and Least Cost Paths:** I calculated a corridor cost surface for the corridor between Santa Monica and San Gabriel and least cost paths between each of the four mountain lion sites considered in the area.
-- **Generating Recommendations:** I had to decide on recommendations to make based on the analysis I did of the Santa Monica and San Gabriel corridor.
+- **Suitability Modeling:** I had to determine, working in a team, what factors and weights to apply for creating a suitability surface for traversal of terrain by mountain lions, which ultimately included ruggedness, land cover, protection status of the land, and distance to roads.
+- **Corridor Cost Surfaces and Least Cost Paths:** I calculated a corridor cost surface for the corridor between Santa Monica and San Gabriel and least cost paths between each of the four mountain lion sites considered in the area using ArcGIS Pro's tools for least cost paths and corridor analysis.
+- **Generating Recommendations:** I made recommendations based on the analysis I did of the Santa Monica and San Gabriel corridor, which can be seen below.
 
 ## Recommendations
 
